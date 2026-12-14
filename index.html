@@ -371,6 +371,111 @@ nav {
   .nav-inner { padding: 10px 16px; border-radius: 50px; }
 }
 
+
+/* ============ NAV: LOG IN MENU ============ */
+.nav-actions { display: flex; align-items: center; gap: 10px; }
+.login-menu { position: relative; }
+.login-menu summary {
+  list-style: none;
+  cursor: pointer;
+  padding: 7px 12px;
+  border-radius: 100px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--text-muted);
+  transition: color 0.2s, background 0.2s;
+}
+.login-menu summary::-webkit-details-marker { display: none; }
+.login-menu summary::after {
+  content: '';
+  display: inline-block;
+  width: 6px; height: 6px;
+  margin-left: 8px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: translateY(-3px) rotate(45deg);
+  transition: transform 0.2s;
+}
+.login-menu[open] summary::after { transform: translateY(0) rotate(225deg); }
+.login-menu summary:hover, .login-menu[open] summary { color: var(--text); background: rgba(10, 10, 15, 0.04); }
+.login-menu-list {
+  position: absolute;
+  right: 0;
+  top: calc(100% + 10px);
+  width: 260px;
+  padding: 6px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-strong);
+  border-radius: 12px;
+  box-shadow: var(--shadow-strong);
+}
+.login-menu-list a {
+  display: block;
+  padding: 10px 12px;
+  border-radius: 8px;
+  transition: background 0.15s;
+}
+.login-menu-list a:hover { background: var(--bg-soft); }
+.login-menu-list strong { display: block; font-size: 14px; font-weight: 500; color: var(--text); }
+.login-menu-list span { display: block; font-size: 13px; color: var(--text-dim); }
+@media (max-width: 768px) { .nav-actions { display: none; } }
+
+/* ============ TWO AUDIENCES ============ */
+.audiences { padding-top: 96px; padding-bottom: 96px; }
+.audience-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 48px;
+}
+.audience-card {
+  display: flex;
+  flex-direction: column;
+  padding: 36px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+.audience-kicker {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--text-dim);
+}
+.audience-card h3 {
+  margin-top: 12px;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 30px;
+  line-height: 1.15;
+  letter-spacing: -0.5px;
+}
+.audience-card ul { list-style: none; margin: 24px 0 32px; flex: 1; }
+.audience-card li {
+  position: relative;
+  padding: 12px 0 12px 22px;
+  border-top: 1px solid var(--border);
+  font-size: 15px;
+  color: var(--text-muted);
+}
+.audience-card li::before {
+  content: '';
+  position: absolute;
+  left: 2px; top: 21px;
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.audience-actions { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
+.audience-link { font-size: 14px; color: var(--text-muted); text-decoration: underline; text-underline-offset: 3px; }
+.audience-link:hover { color: var(--text); }
+@media (max-width: 860px) {
+  .audience-grid { grid-template-columns: 1fr; }
+  .audience-card { padding: 28px 24px; }
+  .audience-card h3 { font-size: 26px; }
+}
+
 /* ============ HERO ============ */
 .hero {
   position: relative;
@@ -2646,16 +2751,30 @@ footer {
       <span class="logo-name">Lumera</span>
     </a>
     <div class="nav-links">
-      <a href="#problem">Problem</a>
       <a href="#detection">Detection</a>
       <a href="#how">How it works</a>
-      <a href="#integrations">Integrations</a>
       <a href="#pricing">Pricing</a>
+      <a href="students.html">For students</a>
       <a href="#faq">FAQ</a>
     </div>
-    <a href="#book-demo" class="nav-cta">
-      Book a demo →
-    </a>
+    <div class="nav-actions">
+      <details class="login-menu">
+        <summary>Log in</summary>
+        <div class="login-menu-list" role="menu">
+          <a href="https://app.lumera.quore-tex.com/login" role="menuitem">
+            <strong>Hiring team</strong>
+            <span>Interviews, candidates and reports</span>
+          </a>
+          <a href="https://app.lumera.quore-tex.com/student/login" role="menuitem">
+            <strong>Student</strong>
+            <span>Mock interviews and your reports</span>
+          </a>
+        </div>
+      </details>
+      <a href="#book-demo" class="nav-cta">
+        Book a demo →
+      </a>
+    </div>
     <button class="nav-burger" id="navBurger" aria-label="Open menu" aria-expanded="false">
       <span></span><span></span><span></span>
     </button>
@@ -2665,12 +2784,13 @@ footer {
 <!-- Mobile nav drawer -->
 <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
   <div class="mobile-drawer-inner">
-    <a href="#problem"      class="mobile-link" onclick="closeDrawer()">Problem</a>
     <a href="#detection"   class="mobile-link" onclick="closeDrawer()">Detection</a>
     <a href="#how"         class="mobile-link" onclick="closeDrawer()">How it works</a>
-    <a href="#integrations" class="mobile-link" onclick="closeDrawer()">Integrations</a>
     <a href="#pricing"     class="mobile-link" onclick="closeDrawer()">Pricing</a>
+    <a href="students.html" class="mobile-link">For students</a>
     <a href="#faq"         class="mobile-link" onclick="closeDrawer()">FAQ</a>
+    <a href="https://app.lumera.quore-tex.com/login" class="mobile-link">Log in: hiring team</a>
+    <a href="https://app.lumera.quore-tex.com/student/login" class="mobile-link">Log in: student</a>
     <a href="#book-demo" class="mobile-cta" onclick="closeDrawer()">Book a demo →</a>
   </div>
 </div>
@@ -2876,6 +2996,44 @@ footer {
 </section>
 
 <!-- ============ PROBLEM ============ -->
+<!-- ============ TWO AUDIENCES ============ -->
+<section class="section-pad audiences" id="audiences">
+  <div class="container">
+    <div class="section-label">One interviewer, two ways to use it</div>
+    <h2 class="section-title">For the team that hires. <em>For the student</em> getting ready.</h2>
+    <div class="audience-grid">
+      <article class="audience-card">
+        <div class="audience-kicker">Hiring teams</div>
+        <h3>Run first-round interviews without taking an engineer off work.</h3>
+        <ul>
+          <li>An AI interviewer joins Google Meet, Teams or Zoom and asks questions from your job description and the candidate's resume.</li>
+          <li>Coding and SQL tasks in a live editor, checked against tests.</li>
+          <li>Integrity signals throughout: camera, screen, other voices, outside help.</li>
+          <li>A scorecard in your dashboard and your ATS when the call ends.</li>
+        </ul>
+        <div class="audience-actions">
+          <a href="#book-demo" class="btn btn-primary">Book a demo <span class="arrow">→</span></a>
+          <a href="https://app.lumera.quore-tex.com/login" class="audience-link">Hiring team login</a>
+        </div>
+      </article>
+      <article class="audience-card">
+        <div class="audience-kicker">Students</div>
+        <h3>Practise with the same interviewer companies use.</h3>
+        <ul>
+          <li>Spoken mock interviews for your target role, or for a real job description you paste.</li>
+          <li>Follow-up questions on your own projects, like a real first round.</li>
+          <li>A report on every answer: what was missing and a stronger way to say it.</li>
+          <li>Your first mock interview is free.</li>
+        </ul>
+        <div class="audience-actions">
+          <a href="students.html" class="btn btn-secondary">For students <span class="arrow">→</span></a>
+          <a href="https://app.lumera.quore-tex.com/student/login" class="audience-link">Student login</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
 <section class="section-pad" id="problem">
   <div class="container">
     <div class="section-label">The problem</div>
@@ -3795,6 +3953,7 @@ footer {
       <a href="#how">How it works</a>
       <a href="#integrations">Integrations</a>
       <a href="#why">Why Lumera</a>
+      <a href="students.html">For students</a>
     </div>
     <div class="footer-col">
       <h4>Company</h4>
@@ -4268,5 +4427,13 @@ burger.addEventListener('click', () => {
   Cal.ns["lumera-demo"]("ui", {"theme":"light","cssVarsPerTheme":{"light":{"cal-brand":"#0d97ad"},"dark":{"cal-brand":"#0d97ad"}},"hideEventTypeDetails":false,"layout":"month_view"});
 </script>
 
+<script>
+  // The log-in menu closes when you click anywhere else.
+  document.addEventListener('click', function (e) {
+    document.querySelectorAll('.login-menu[open]').forEach(function (menu) {
+      if (!menu.contains(e.target)) menu.removeAttribute('open');
+    });
+  });
+</script>
 </body>
 </html>
