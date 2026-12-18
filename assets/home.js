@@ -163,7 +163,8 @@
     });
   }
 
-  // 5. Pricing: the plan for the number of interviews a month.
+  // 5. Pricing: the plan for the number of interviews a month. Starts from the prices written
+  // in the page; pricing.js swaps in the live price list (lumera:pricing) when it loads.
   var calc = document.querySelector('[data-calc]');
   if (calc) {
     var range = calc.querySelector('input');
@@ -171,21 +172,41 @@
     var fmt = function (n) { return '₹' + Math.round(n).toLocaleString('en-IN'); };
     var plans = { trial: document.querySelector('[data-plan="trial"]'), starter: document.querySelector('[data-plan="starter"]'),
                   growth: document.querySelector('[data-plan="growth"]'), enterprise: document.querySelector('[data-plan="enterprise"]') };
+    var tiers = { trial: 5, starter: { n: 40, price: 9999, name: 'Starter' }, growth: { n: 150, price: 29999, name: 'Growth' } };
+    var ticks = calc.querySelectorAll('.ticks span');
+    var pos = function (v) { return ((v - 5) / 295 * 100) + '%'; };
     var update = function () {
       var n = +range.value, plan, price, each;
-      if (n <= 5) { plan = 'trial'; price = 0; }
-      else if (n <= 40) { plan = 'starter'; price = 9999; }
-      else if (n <= 150) { plan = 'growth'; price = 29999; }
+      if (n <= tiers.trial) { plan = 'trial'; price = 0; }
+      else if (tiers.starter && n <= tiers.starter.n) { plan = 'starter'; price = tiers.starter.price; }
+      else if (tiers.growth && n <= tiers.growth.n) { plan = 'growth'; price = tiers.growth.price; }
       else { plan = 'enterprise'; price = null; }
       each = price ? price / n : null;
       output.textContent = n === 300 ? '300+' : n;
-      calc.querySelector('[data-calc-plan]').textContent = { trial: 'Free trial', starter: 'Starter', growth: 'Growth', enterprise: 'Enterprise' }[plan];
+      calc.querySelector('[data-calc-plan]').textContent = plan === 'trial' ? 'Free trial' : plan === 'enterprise' ? 'Enterprise' : tiers[plan].name;
       calc.querySelector('[data-calc-price]').textContent = price === null ? 'Custom' : price === 0 ? 'Free' : fmt(price);
       calc.querySelector('[data-calc-each]').textContent = price === null ? 'Volume price' : price === 0 ? 'Free' : fmt(each);
       calc.querySelector('[data-calc-hours]').textContent = n + (n === 300 ? '+' : '') + ' hours';
       range.style.setProperty('--fill', ((n - 5) / 295 * 100) + '%');
       Object.keys(plans).forEach(function (k) { if (plans[k]) plans[k].classList.toggle('match', k === plan); });
     };
+    document.addEventListener('lumera:pricing', function (e) {
+      var data = e.detail || {};
+      var find = function (code) { return (data.company || []).filter(function (p) { return p.code === code; })[0]; };
+      var s = find('STARTER'), g = find('PROFESSIONAL');
+      var fits = function (p) { return p && p.price != null && p.interviews > 0 && p.interviews < 300; };
+      tiers.starter = fits(s) ? { n: s.interviews, price: s.price, name: s.name } : null;
+      tiers.growth = fits(g) ? { n: g.interviews, price: g.price, name: g.name } : null;
+      if (data.policies && typeof data.policies.trial_interviews === 'number') tiers.trial = Math.max(0, data.policies.trial_interviews);
+      if (ticks.length === 4) {
+        [tiers.starter, tiers.growth].forEach(function (t, i) {
+          var el = ticks[i + 1];
+          el.hidden = !t;
+          if (t) { el.textContent = t.n; el.style.left = pos(t.n); }
+        });
+      }
+      update();
+    });
     range.addEventListener('input', update);
     update();
   }
