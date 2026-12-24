@@ -1,0 +1,7 @@
+# Browsers must ask for the newest page each time. Styles and scripts get a new
+# address with every update (see deploy.yml), so those can still be kept.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
