@@ -51,7 +51,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
@@ -80,7 +80,7 @@
           <a href="https://app.lumera.quore-tex.com/practice/login"><strong>Practice</strong><span>Mock interviews for job seekers</span></a>
         </div>
       </details>
-      <a href="#demo" class="btn btn-primary btn-sm">Book a demo</a>
+      <a href="#demo" class="btn btn-ghost btn-sm">Book a demo</a>
     </div>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false">
       <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 5h12M3 9h12M3 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -104,20 +104,19 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="pill"><b>New</b> Candidates can now interrupt it, like a person</span>
-      <h1 class="h1">The AI interviewer for <span class="accent-text">first-round hiring</span>.</h1>
+      <h1 class="h1">The AI interviewer for <span style="white-space:nowrap">first-round</span> hiring.</h1>
       <p class="lead">
         Lumera joins your Google Meet, Teams or Zoom call, interviews the candidate from your job description and their resume,
         and sends your team a scorecard when the call ends.
       </p>
       <div class="actions">
-        <a href="#demo" class="btn btn-primary">Book a demo <span class="arr">→</span></a>
+        <a href="#demo" class="btn btn-primary">Book a demo</a>
         <a href="https://app.lumera.quore-tex.com/signup" class="btn btn-secondary">Start free: 5 interviews</a>
       </div>
       <div class="hero-note">
-        <span><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No card needed</span>
-        <span><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No software for the candidate</span>
-        <span><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Built in India</span>
+        <span>No card needed</span>
+        <span>No software for the candidate</span>
+        <span>Built in India</span>
       </div>
     </div>
 
@@ -142,31 +141,30 @@
         <p class="caption" aria-live="off"><span class="who" data-who>Lumera:</span> <span data-say>You said you moved the reports to a background job. What happens if that job fails halfway?</span></p>
       </div>
 
-      <div class="frame float-card" data-card>
+      <div class="float-card" data-card>
         <div class="row">
           <div>
             <p class="small">Scorecard ready</p>
-            <p class="score"><span data-score>74</span><small>/100</small></p>
+            <p class="score"><span data-score>74</span><small>of 100</small></p>
           </div>
-          <span class="badge green">Recommend next round</span>
+          <p class="small">Recommend next round</p>
         </div>
-        <div class="bars" style="margin-top:16px">
-          <div class="bar-row">Projects and communication<b>8/10</b><span class="track"><i data-w="80" style="width:80%"></i></span></div>
-          <div class="bar-row">Coding and problem solving<b>7/10</b><span class="track"><i data-w="70" style="width:70%"></i></span></div>
-        </div>
+        <div class="wavebars small-wave" aria-hidden="true"><i style="height:70%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:70%"></i><i style="height:80%"></i></div>
       </div>
     </div>
   </div>
 </section>
 
+<div class="sheet">
+
 <!-- Platforms -->
 <div class="platforms">
   <div class="wrap platforms-inner">
     <strong>Joins the call where your interviews already happen</strong>
-    <span class="pf"><i style="background:#00897b"></i>Google Meet</span>
-    <span class="pf"><i style="background:#5b5fc7"></i>Microsoft Teams</span>
-    <span class="pf"><i style="background:#2d8cff"></i>Zoom</span>
-    <span class="pf"><i style="background:#e42527"></i>Zoho Recruit</span>
+    <span class="pf">Google Meet</span>
+    <span class="pf">Microsoft Teams</span>
+    <span class="pf">Zoom</span>
+    <span class="pf">Zoho Recruit</span>
   </div>
 </div>
 
@@ -174,7 +172,6 @@
 <section class="section" id="how">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">How it works</p>
       <h2 class="h2">Your first round, run for you. Your team makes the call.</h2>
     </div>
     <div class="how reveal" data-how>
@@ -199,7 +196,7 @@
       <div class="how-panels">
         <div class="how-panel active" id="how-1" role="tabpanel" aria-labelledby="tab-1">
           <div class="frame">
-            <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span>Schedule AI interview<span class="sample-tag">Sample data</span></div>
+            <div class="frame-bar">Schedule AI interview<span class="sample-tag">Sample data</span></div>
             <div class="mock-form">
               <div class="mock-row">
                 <div class="mock-field"><p>Candidate</p><div class="mock-input">Rohan Verma</div></div>
@@ -211,13 +208,13 @@
                 <div class="mock-field"><p>Length</p><div class="mock-input">30 min · coding task on</div></div>
               </div>
             </div>
-            <div class="mail"><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Invitation sent to rohan.verma@example.com with the Google Meet link</div>
+            <div class="mail">Invitation sent to rohan.verma@example.com with the Google Meet link</div>
           </div>
         </div>
 
         <div class="how-panel" id="how-2" role="tabpanel" aria-labelledby="tab-2">
           <div class="frame">
-            <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span>Live transcript<span class="sample-tag">Sample data</span></div>
+            <div class="frame-bar">Live transcript<span class="sample-tag">Sample data</span></div>
             <div class="transcript">
               <div><span>11:02</span><p><b>Lumera</b> Tell me about a project you built and the part you owned.</p></div>
               <div><span>11:03</span><p><b>Rohan</b> An order dashboard in Django. I wrote the API and moved slow reports to a Celery job.</p></div>
@@ -231,14 +228,14 @@
 
         <div class="how-panel" id="how-3" role="tabpanel" aria-labelledby="tab-3">
           <div class="frame">
-            <div class="frame-bar"><span class="dots"><i></i><i></i><i></i></span>Interviews · Backend Developer<span class="sample-tag">Sample data</span></div>
+            <div class="frame-bar">Interviews · Backend Developer<span class="sample-tag">Sample data</span></div>
             <div class="transcript" style="gap:0;padding:0">
               <div style="grid-template-columns:1fr auto auto;align-items:center;gap:16px;padding:14px 20px;border-bottom:1px solid var(--border)"><p><b>Rohan Verma</b><br /><span>Today, 11:00 · 30 min</span></p><strong style="font-size:18px">74</strong><span class="badge green">Next round</span></div>
               <div style="grid-template-columns:1fr auto auto;align-items:center;gap:16px;padding:14px 20px;border-bottom:1px solid var(--border)"><p><b>Meera Iyer</b><br /><span>Today, 9:30 · 30 min</span></p><strong style="font-size:18px">81</strong><span class="badge green">Next round</span></div>
               <div style="grid-template-columns:1fr auto auto;align-items:center;gap:16px;padding:14px 20px;border-bottom:1px solid var(--border)"><p><b>Arjun Nair</b><br /><span>Yesterday · 30 min</span></p><strong style="font-size:18px">58</strong><span class="badge amber">Worth a listen</span></div>
               <div style="grid-template-columns:1fr auto auto;align-items:center;gap:16px;padding:14px 20px"><p><b>Kavya Rao</b><br /><span>Yesterday · 30 min</span></p><strong style="font-size:18px">42</strong><span class="badge grey">Not this time</span></div>
             </div>
-            <div class="mail" style="margin-top:16px;background:var(--accent-subtle);color:var(--accent)"><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Scorecards also sent to Zoho Recruit</div>
+            <div class="mail" style="margin-top:16px;background:var(--accent-subtle);color:var(--accent)">Scorecards also sent to Zoho Recruit</div>
           </div>
         </div>
       </div>
@@ -250,13 +247,12 @@
 <section class="section alt" id="scorecard">
   <div class="wrap split">
     <div class="reveal">
-      <p class="eyebrow">What your team gets</p>
       <h2 class="h2">A scorecard you can check, not just a number.</h2>
       <ul class="points">
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Every answer marked against your job</strong><span>A score for each skill and each question, with strengths and gaps in plain words.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Graded twice</strong><span>Two independent gradings are averaged. When they disagree, the scorecard tells you the interview is worth a listen.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>The full recording and transcript</strong><span>Read or listen to any answer yourself before you decide.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Integrity signals from the call</strong><span>Camera off, screen not shared, another voice answering: noted with the time, for you to review.</span></div></li>
+        <li><div><strong>Every answer marked against your job</strong><span>A score for each skill and each question, with strengths and gaps in plain words.</span></div></li>
+        <li><div><strong>Graded twice</strong><span>Two independent gradings are averaged. When they disagree, the scorecard tells you the interview is worth a listen.</span></div></li>
+        <li><div><strong>The full recording and transcript</strong><span>Read or listen to any answer yourself before you decide.</span></div></li>
+        <li><div><strong>Integrity signals from the call</strong><span>Camera off, screen not shared, another voice answering: noted with the time, for you to review.</span></div></li>
       </ul>
     </div>
 
@@ -270,17 +266,16 @@
           </div>
           <span class="sample-tag">Sample data</span>
         </div>
-        <div class="sc-body">
-          <div class="sc-score">
-            <p class="small">Overall score</p>
-            <p class="score" style="margin-top:6px"><span data-count="74">74</span><small>/100</small></p>
-            <span class="badge green" style="margin-top:12px">Recommend next round</span>
+        <div class="plate">
+          <div>
+            <p class="plate-label">Interview score</p>
+            <p class="score"><span data-count="74">74</span><small>of 100</small></p>
+            <p class="plate-band">Recommend next round</p>
           </div>
-          <div class="sc-bars bars">
-            <div class="bar-row">Projects and communication<b>8/10</b><span class="track"><i data-w="80" style="width:80%"></i></span></div>
-            <div class="bar-row">Fundamentals and OOP<b>7/10</b><span class="track"><i data-w="70" style="width:70%"></i></span></div>
-            <div class="bar-row">Coding and problem solving<b>7/10</b><span class="track"><i data-w="70" style="width:70%"></i></span></div>
-            <div class="bar-row">SQL and databases<b>5/10</b><span class="track"><i class="amber" data-w="50" style="width:50%"></i></span></div>
+          <div class="plate-wave">
+            <p class="plate-label">9 questions, start to finish. Taller is a better answer.</p>
+            <div class="wavebars" aria-hidden="true"><i style="height:70%"></i><i style="height:80%"></i><i style="height:60%"></i><i style="height:80%"></i><i style="height:70%"></i><i style="height:50%"></i><i style="height:90%"></i><i style="height:70%"></i><i style="height:80%"></i></div>
+            <div class="wavenums" aria-hidden="true"><span>7</span><span>8</span><span>6</span><span>8</span><span>7</span><span>5</span><span>9</span><span>7</span><span>8</span></div>
           </div>
         </div>
         <div class="sc-foot">
@@ -312,14 +307,13 @@
 <section class="section" id="coding">
   <div class="wrap split flip">
     <div class="reveal">
-      <p class="eyebrow">Coding and SQL</p>
       <h2 class="h2">Code is run against tests, not guessed at.</h2>
       <p class="lead" style="margin-top:16px">
         For technical roles, Lumera gives a short task in a live code editor. Every task is checked against its own tests before an interview uses it, and the candidate's code is run against the same tests.
       </p>
       <ul class="points">
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Tasks set in your industry</strong><span>Not textbook puzzles. A small, real problem the candidate has not memorised.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><div><strong>Follow-up on their own code</strong><span>Lumera asks about an edge case or a line they wrote, and never gives the answer away.</span></div></li>
+        <li><div><strong>Tasks set in your industry</strong><span>Not textbook puzzles. A small, real problem the candidate has not memorised.</span></div></li>
+        <li><div><strong>Follow-up on their own code</strong><span>Lumera asks about an edge case or a line they wrote, and never gives the answer away.</span></div></li>
       </ul>
     </div>
 
@@ -332,10 +326,10 @@
     counts = Counter(o[<span class="s">"item"</span>] <span class="k">for</span> o <span class="k">in</span> orders)
     <span class="k">return</span> [item <span class="k">for</span> item, _ <span class="k">in</span> counts.most_common(n)]</pre>
       <div class="tests">
-        <div class="pass show">✓ Typical day of orders<span class="n">passed</span></div>
-        <div class="pass show">✓ Fewer than three items<span class="n">passed</span></div>
-        <div class="pass show">✓ Empty list<span class="n">passed</span></div>
-        <div class="fail show">✕ Two items tied for third<span class="n">failed</span></div>
+        <div class="pass show">Typical day of orders<span class="n">passed</span></div>
+        <div class="pass show">Fewer than three items<span class="n">passed</span></div>
+        <div class="pass show">Empty list<span class="n">passed</span></div>
+        <div class="fail show">Two items tied for third<span class="n">failed</span></div>
         <div class="show" style="color:#b9bdc7">6 of 7 tests passed</div>
       </div>
     </div>
@@ -346,27 +340,22 @@
 <section class="section dark">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">Built for real interviews</p>
       <h2 class="h2">It behaves like a good interviewer.</h2>
     </div>
     <div class="feature-grid">
       <div class="feature reveal">
-        <span class="ic"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M4 10h1M7.5 6v8M11 4v12M14.5 7v6M17 10h-.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
         <h3>Speaks Indian English</h3>
         <p>Listens and answers in about two seconds. The candidate can interrupt it, like a person.</p>
       </div>
       <div class="feature reveal">
-        <span class="ic"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="10" cy="10" r="7" stroke="currentColor" stroke-width="1.6"/><path d="M10 6v4l2.5 2" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
         <h3>Waits while they think</h3>
         <p>“Let me think” gets time, not the next question. It repeats a question when asked.</p>
       </div>
       <div class="feature reveal">
-        <span class="ic"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><circle cx="7" cy="7" r="3" stroke="currentColor" stroke-width="1.6"/><circle cx="14" cy="8" r="2.2" stroke="currentColor" stroke-width="1.6"/><path d="M2.5 16c.6-2.6 2.3-4 4.5-4s3.9 1.4 4.5 4M12 15.5c.4-1.8 1.4-2.7 2.8-2.7 1.3 0 2.3.9 2.7 2.7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
         <h3>Knows who is talking</h3>
         <p>If your hiring manager joins to watch, Lumera answers the candidate, not them.</p>
       </div>
       <div class="feature reveal">
-        <span class="ic"><svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><rect x="3" y="4.5" width="14" height="12" rx="2" stroke="currentColor" stroke-width="1.6"/><path d="M3 8.5h14M7 3v3M13 3v3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg></span>
         <h3>Keeps to time</h3>
         <p>Ends on time and leaves a few minutes for the candidate's own questions.</p>
       </div>
@@ -381,7 +370,6 @@
 <section class="section" id="integrations">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">Integrations</p>
       <h2 class="h2">Works with the tools you already use.</h2>
     </div>
     <div class="ints">
@@ -413,7 +401,7 @@
         <h2 class="h2">Job seekers practise with the same interviewer.</h2>
         <p>Spoken mock interviews for students and working professionals, with a report on every answer. The first one is free.</p>
       </div>
-      <a href="practice.html" class="btn btn-secondary">Lumera Practice <span class="arr">→</span></a>
+      <a href="practice.html" class="btn btn-secondary">Lumera Practice</a>
     </div>
   </div>
 </section>
@@ -422,7 +410,6 @@
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">Pricing</p>
       <h2 class="h2">Pay for interviews, not seats.</h2>
       <p class="lead" data-usage-rule>Only completed interviews count. If the candidate doesn't show up, you aren't charged.</p>
     </div>
@@ -448,9 +435,9 @@
         <div class="price">Free</div>
         <div class="per">no card needed</div>
         <ul>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-trial-count>5 AI interviews</span></li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Full scorecards</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Coding and SQL tasks</li>
+          <li><span data-trial-count>5 AI interviews</span></li>
+          <li>Full scorecards</li>
+          <li>Coding and SQL tasks</li>
         </ul>
         <a href="https://app.lumera.quore-tex.com/signup" class="btn btn-secondary">Start free</a>
       </div>
@@ -459,22 +446,22 @@
         <div class="price" data-price>₹9,999<small> /month</small></div>
         <div class="per" data-per>40 interviews a month</div>
         <ul data-features>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>About ₹250 per interview</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Recording and transcript</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Integrity signals</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Zoho Recruit</li>
+          <li>About ₹250 per interview</li>
+          <li>Recording and transcript</li>
+          <li>Integrity signals</li>
+          <li>Zoho Recruit</li>
         </ul>
         <a href="https://app.lumera.quore-tex.com/signup" class="btn btn-secondary">Start with a free trial</a>
       </div>
       <div class="plan featured reveal" data-plan="growth" data-plan-code="PROFESSIONAL" data-recurring>
-        <div class="plan-name">Growth <span class="badge blue">Best value</span></div>
+        <div class="plan-name">Growth<span class="best">Best value</span></div>
         <div class="price" data-price>₹29,999<small> /month</small></div>
         <div class="per" data-per>150 interviews a month</div>
         <ul data-features>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>About ₹200 per interview</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in Starter</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Other ATS integrations on request</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Your own questions and templates</li>
+          <li>About ₹200 per interview</li>
+          <li>Everything in Starter</li>
+          <li>Other ATS integrations on request</li>
+          <li>Your own questions and templates</li>
         </ul>
         <a href="#demo" class="btn btn-primary">Book a demo</a>
       </div>
@@ -483,10 +470,10 @@
         <div class="price" data-price>Custom</div>
         <div class="per" data-per>for high volume</div>
         <ul data-features>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Volume pricing</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Single sign-on on request</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Custom data retention</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>A dedicated contact</li>
+          <li>Volume pricing</li>
+          <li>Single sign-on on request</li>
+          <li>Custom data retention</li>
+          <li>A dedicated contact</li>
         </ul>
         <a href="mailto:lumera@quore-tex.com?subject=Lumera%20Enterprise" class="btn btn-secondary">Contact us</a>
       </div>
@@ -499,22 +486,18 @@
 <section class="section alt" id="security">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">Security and privacy</p>
       <h2 class="h2">Built to respect the candidate, too.</h2>
     </div>
     <div class="sec">
       <div class="reveal">
-        <span class="ic"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M9 2l6 2.5v4c0 3.6-2.5 6.5-6 7.5-3.5-1-6-3.9-6-7.5v-4L9 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
         <h3 class="h3">Consent first</h3>
         <p class="body">Candidates agree before the interview. Lumera says it is an AI interviewer and that the session is recorded.</p>
       </div>
       <div class="reveal">
-        <span class="ic"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><rect x="3" y="8" width="12" height="8" rx="2" stroke="currentColor" stroke-width="1.5"/><path d="M6 8V6a3 3 0 016 0v2" stroke="currentColor" stroke-width="1.5"/></svg></span>
         <h3 class="h3">Only your team</h3>
         <p class="body">Scorecards, recordings and transcripts are visible to your organisation's users, by role.</p>
       </div>
       <div class="reveal">
-        <span class="ic"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M4 5h10M7 5V3.5h4V5M5.5 5l.7 10h5.6l.7-10" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span>
         <h3 class="h3">Deleted on request</h3>
         <p class="body">A candidate's data can be erased on request, in line with India's DPDP Act. <a href="dpdp.html" class="link">How we handle data</a></p>
       </div>
@@ -526,7 +509,6 @@
 <section class="section" id="faq">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">FAQ</p>
       <h2 class="h2">Questions, answered.</h2>
     </div>
     <div class="faq">
@@ -558,7 +540,6 @@
 <section class="section alt" id="demo">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">Book a demo</p>
       <h2 class="h2">See a Lumera interview in 30 minutes.</h2>
       <p class="lead">We'll run a short interview with you as the candidate, then walk through the scorecard it produces.</p>
     </div>
@@ -568,6 +549,7 @@
   </div>
 </section>
 
+</div>
 </main>
 
 <!-- Footer -->

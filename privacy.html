@@ -14,12 +14,12 @@
 <link rel="icon" type="image/png" sizes="256x256" href="images/lumera-favicon-256.png" />
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #f7f7f8; --bg-soft: #f0f1f3; --bg-card: #ffffff;
+  --bg: #fbfaf7; --bg-soft: #f4f2ec; --bg-card: #ffffff;
   --border: rgba(10,10,15,0.08); --border-strong: rgba(10,10,15,0.15);
-  --text: #14171f; --text-muted: #474c57; --text-dim: #626874;
+  --text: #14171f; --text-muted: #474c57; --text-dim: #5f626b;
   --accent: #14171f; --success: #166534;
   --brand-gradient: linear-gradient(#14171f, #14171f);
   --font-display: 'Inter', system-ui, sans-serif;
@@ -32,7 +32,7 @@ a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px
 
 nav {
   position: sticky; top: 0; z-index: 100;
-  background: rgba(247,247,248,0.92); backdrop-filter: blur(20px);
+  background: #101319; backdrop-filter: blur(20px);
   border-bottom: 1px solid var(--border);
 }
 .nav-inner {
@@ -80,6 +80,14 @@ footer {
   font-size: 13px; color: var(--text-dim); text-align: center;
 }
 footer a { color: var(--text-dim); }
+/* The product's look: an ink bar, medium headings */
+body { font-optical-sizing: auto; font-feature-settings: 'cv11', 'ss03'; }
+nav { border-bottom: none; }
+.logo-name { background: none; -webkit-text-fill-color: #fff; color: #fff; font-size: 18px; }
+.nav-back { color: #c9ccd4; }
+.nav-back:hover { color: #fff; }
+.doc-title, .doc-title em, h2 { font-weight: 500; }
+.doc-title { letter-spacing: -0.035em; }
 </style>
 </head>
 <body>

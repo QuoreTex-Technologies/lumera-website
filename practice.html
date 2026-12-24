@@ -18,7 +18,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/site.css" />
 <style>
   .chat { padding: 16px; display: flex; flex-direction: column; gap: 10px; }
@@ -53,7 +53,7 @@
     </nav>
     <div class="header-actions">
       <a href="https://app.lumera.quore-tex.com/practice/login" class="btn btn-secondary btn-sm" style="border-color:transparent;background:transparent">Log in</a>
-      <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-primary btn-sm">Start free</a>
+      <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-ghost btn-sm">Start free</a>
     </div>
     <button class="burger" type="button" aria-label="Open menu" aria-expanded="false">
       <svg width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true"><path d="M3 5h12M3 9h12M3 13h12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
@@ -75,20 +75,19 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <p class="eyebrow">Lumera Practice · for students and professionals</p>
       <h1 class="h1">Practise with the interviewer companies use.</h1>
       <p class="lead">
         A spoken mock interview for the job you want, from campus placements to a senior switch. The interviewer asks about
         your own projects, follows up on your answers, and gives you a report on every answer when you finish.
       </p>
       <div class="actions">
-        <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-primary">Start your free mock <span class="arr">→</span></a>
+        <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-primary">Start your free mock</a>
         <a href="#report" class="btn btn-secondary">See a sample report</a>
       </div>
       <div class="hero-note">
-        <span><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>First mock free</span>
-        <span><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No card needed</span>
-        <span><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>In your browser</span>
+        <span>First mock free</span>
+        <span>No card needed</span>
+        <span>In your browser</span>
       </div>
     </div>
 
@@ -107,10 +106,11 @@
   </div>
 </section>
 
+<div class="sheet">
+
 <section class="section alt" id="how">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">How it works</p>
       <h2 class="h2">From a 15-minute warm-up to a 45-minute senior round.</h2>
     </div>
     <div class="steps">
@@ -127,17 +127,12 @@
 <section class="section" id="report">
   <div class="wrap split">
     <div class="reveal">
-      <p class="eyebrow">Your report</p>
       <h2 class="h2">Not just a score. What to say instead.</h2>
       <ul class="points">
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <div><strong>Every answer, marked</strong><span>What worked, what was missing, and a stronger version of your own answer.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <div><strong>How you spoke</strong><span>Speaking pace, filler words and answer length, with what good looks like.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <div><strong>Code that is actually run</strong><span>Coding tasks are tested, so you see which cases passed and which failed.</span></div></li>
-        <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <div><strong>What to practise next</strong><span>Three specific things, so your next mock goes better than the last.</span></div></li>
+        <li><div><strong>Every answer, marked</strong><span>What worked, what was missing, and a stronger version of your own answer.</span></div></li>
+        <li><div><strong>How you spoke</strong><span>Speaking pace, filler words and answer length, with what good looks like.</span></div></li>
+        <li><div><strong>Code that is actually run</strong><span>Coding tasks are tested, so you see which cases passed and which failed.</span></div></li>
+        <li><div><strong>What to practise next</strong><span>Three specific things, so your next mock goes better than the last.</span></div></li>
       </ul>
     </div>
 
@@ -149,20 +144,19 @@
         </div>
         <span class="sample-tag">Sample</span>
       </div>
-      <div class="sc-body">
-        <div class="sc-score">
-          <p class="small">Overall score</p>
-          <p class="score" style="margin-top:6px">68<small>/100</small></p>
-          <span class="badge amber" style="margin-top:12px">Nearly there</span>
+      <div class="plate">
+          <div>
+            <p class="plate-label">Interview score</p>
+            <p class="score"><span data-count="68">68</span><small>of 100</small></p>
+            <p class="plate-band">Nearly there</p>
+          </div>
+          <div class="plate-wave">
+            <p class="plate-label">8 questions, start to finish. Taller is a better answer.</p>
+            <div class="wavebars" aria-hidden="true"><i style="height:80%"></i><i style="height:70%"></i><i style="height:40%"></i><i style="height:60%"></i><i style="height:70%"></i><i style="height:80%"></i><i style="height:50%"></i><i style="height:80%"></i></div>
+            <div class="wavenums" aria-hidden="true"><span>8</span><span>7</span><span>4</span><span>6</span><span>7</span><span>8</span><span>5</span><span>8</span></div>
+          </div>
         </div>
-        <div class="sc-bars bars">
-          <div class="bar-row">Explaining your projects<b>8/10</b><span class="track"><i style="width:80%"></i></span></div>
-          <div class="bar-row">Python fundamentals<b>7/10</b><span class="track"><i style="width:70%"></i></span></div>
-          <div class="bar-row">Problem solving<b>6/10</b><span class="track"><i class="amber" style="width:60%"></i></span></div>
-          <div class="bar-row">SQL and databases<b>4/10</b><span class="track"><i class="red" style="width:40%"></i></span></div>
-        </div>
-      </div>
-      <div style="padding:20px 24px;border-top:1px solid var(--border);font-size:14px">
+        <div style="padding:20px 24px;border-top:1px solid var(--border);font-size:14px">
         <div style="display:flex;gap:12px;align-items:flex-start">
           <span class="small" style="font-weight:600">Q3</span>
           <p style="flex:1;font-weight:500">How would you make the home page query fast as posts grow?</p>
@@ -179,7 +173,6 @@
 <section class="section alt">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">Why Lumera</p>
       <h2 class="h2">Practice that feels like the real round.</h2>
     </div>
     <div class="facts reveal">
@@ -194,7 +187,6 @@
 <section class="section" id="pricing">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">Pricing</p>
       <h2 class="h2">Start free. Pay when it helps.</h2>
     </div>
     <div class="plans three">
@@ -203,21 +195,21 @@
         <div class="price">₹0</div>
         <div class="per">to try it once</div>
         <ul>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-free-mock>1 mock interview, 15 minutes</span></li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Full report on every answer</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Any role</li>
+          <li><span data-free-mock>1 mock interview, 15 minutes</span></li>
+          <li>Full report on every answer</li>
+          <li>Any role</li>
         </ul>
         <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-secondary">Start free</a>
       </div>
       <div class="plan featured reveal" data-plan-code="PACK" data-practice>
-        <div class="plan-name">Practice pack <span class="badge blue">Best value</span></div>
+        <div class="plan-name">Practice pack<span class="best">Best value</span></div>
         <div class="price" data-price>₹299</div>
         <div class="per" data-per>one time · 5 mock interviews</div>
         <ul data-features>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>5 mock interviews, up to 30 minutes</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Coding and SQL tasks, checked against tests</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Practise for a pasted job description</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Use within 90 days</li>
+          <li>5 mock interviews, up to 30 minutes</li>
+          <li>Coding and SQL tasks, checked against tests</li>
+          <li>Practise for a pasted job description</li>
+          <li>Use within 90 days</li>
         </ul>
         <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-primary">Get the pack</a>
       </div>
@@ -226,9 +218,9 @@
         <div class="price" data-price>₹599<small> /month</small></div>
         <div class="per" data-per>for senior and deeper rounds · no auto-renewal</div>
         <ul data-features>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>10 mock interviews, up to 45 minutes (a 45-minute one counts as 2)</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Everything in the pack</li>
-          <li><svg class="tick" viewBox="0 0 16 16" fill="none" aria-hidden="true"><path d="M3.5 8.5l3 3 6-7" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Deeper follow-ups for experienced roles</li>
+          <li>10 mock interviews, up to 45 minutes (a 45-minute one counts as 2)</li>
+          <li>Everything in the pack</li>
+          <li>Deeper follow-ups for experienced roles</li>
         </ul>
         <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-secondary">Choose monthly</a>
       </div>
@@ -240,11 +232,10 @@
 <section class="section alt" id="colleges">
   <div class="wrap split">
     <div class="reveal">
-      <p class="eyebrow">For colleges and training institutes</p>
       <h2 class="h2">Get your whole batch interview-ready.</h2>
       <p class="lead" style="margin-top:16px">A yearly licence for your students, with a dashboard for the placement cell.</p>
       <div class="actions" style="margin-top:28px">
-        <a href="mailto:lumera@quore-tex.com?subject=Lumera%20for%20our%20college" class="btn btn-primary">Talk to us <span class="arr">→</span></a>
+        <a href="mailto:lumera@quore-tex.com?subject=Lumera%20for%20our%20college" class="btn btn-secondary">Talk to us</a>
       </div>
     </div>
     <ul class="college-list reveal">
@@ -258,7 +249,6 @@
 <section class="section" id="faq">
   <div class="wrap">
     <div class="intro reveal">
-      <p class="eyebrow">FAQ</p>
       <h2 class="h2">Questions, answered.</h2>
     </div>
     <div class="faq">
@@ -301,11 +291,12 @@
         <h2 class="h2">Your next interview, practised.</h2>
         <p>A mock now saves you an awkward silence later.</p>
       </div>
-      <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-primary">Start your free mock <span class="arr">→</span></a>
+      <a href="https://app.lumera.quore-tex.com/practice/login?new=1" class="btn btn-primary">Start your free mock</a>
     </div>
   </div>
 </section>
 
+</div>
 </main>
 
 <footer class="footer">
