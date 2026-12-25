@@ -545,3 +545,25 @@ img { display: block; max-width: 100%; }
   .call .tile .wave { display: none; }
   .sheet { margin: 0 4px 4px; border-radius: 16px; }
 }
+
+/* The problem: today, and with Lumera */
+.hero-else { margin-top: 28px; font-size: 14px; color: #a0a5b1; }
+.hero-else a { color: #fff; text-decoration: underline; text-decoration-color: #4a5060; text-underline-offset: 3px; }
+.versus > div { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; padding: 24px 0; border-top: 1px solid var(--border); font-size: 18px; line-height: 1.5; }
+.versus > .versus-head { padding: 0 0 12px; border-top: none; font-size: 14px; color: var(--ink-3); }
+.versus p:first-child { color: var(--ink-3); }
+.versus p:last-child { font-weight: 500; }
+.versus small { display: none; }
+.next { margin-top: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 24px; }
+.next p { font-size: 15px; color: var(--ink-2); }
+@media (max-width: 960px) {
+  .header-actions .btn-primary { display: inline-flex; }
+  .header-actions + .burger { margin-left: 0; }
+  .header-inner { gap: 12px; }
+}
+@media (max-width: 600px) {
+  .versus > .versus-head { display: none; }
+  .versus > div { grid-template-columns: 1fr; gap: 14px; font-size: 17px; }
+  .versus small { display: block; font-size: 13px; font-weight: 400; color: var(--ink-3); }
+  .next .btn, .band .btn { width: 100%; }
+}

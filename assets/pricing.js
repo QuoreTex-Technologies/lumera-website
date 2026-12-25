@@ -62,6 +62,7 @@
 
     // Trial, free mock, student price, GST and the usage rule.
     if (typeof p.trial_interviews === 'number') {
+      setText('[data-trial-free]', p.trial_interviews > 0 ? plural(p.trial_interviews, 'free interview') : 'Free account');
       setText('[data-trial-count]', p.trial_interviews > 0 ? plural(p.trial_interviews, 'AI interview') : 'Book a demo to try it');
     }
     if (typeof p.practice_free_max_minutes === 'number') {
