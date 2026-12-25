@@ -567,3 +567,22 @@ img { display: block; max-width: 100%; }
   .versus small { display: block; font-size: 13px; font-weight: 400; color: var(--ink-3); }
   .next .btn, .band .btn { width: 100%; }
 }
+
+/* Two customers, two doors: companies that hire, and people looking for a job */
+.who { background: var(--frame); border-bottom: 1px solid var(--night-line); }
+.who .wrap { display: flex; gap: 28px; }
+.who a { padding: 12px 0 10px; font-size: 14px; font-weight: 500; color: #a0a5b1; border-bottom: 2px solid transparent; }
+.who a:hover { color: #fff; }
+.who a[aria-current] { color: #fff; border-bottom-color: var(--brand); }
+.who :focus-visible { outline-color: #fff; }
+.doors { margin-top: 36px; display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.door { display: flex; flex-direction: column; padding: 20px; border: 1px solid var(--night-line); border-radius: 14px; }
+.door h2 { font-size: 17px; font-weight: 500; color: #fff; }
+.door p { margin: 6px 0 20px; flex: 1; font-size: 14px; line-height: 1.5; color: #c9ccd4; }
+.hero-note a { color: #c9ccd4; text-decoration: underline; text-decoration-color: #4a5060; text-underline-offset: 3px; }
+.hero-note a:hover { color: #fff; }
+@media (max-width: 600px) {
+  .doors { grid-template-columns: 1fr; margin-top: 28px; }
+  .door { padding: 16px; }
+  .door p { margin-bottom: 14px; }
+}
